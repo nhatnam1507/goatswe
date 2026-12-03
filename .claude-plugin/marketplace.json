@@ -1,0 +1,22 @@
+{
+  "name": "goatswe",
+  "owner": {
+    "name": "Nam Nguyen",
+    "email": "nhatnam.150798@gmail.com"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by goatswe"
+  },
+  "plugins": [
+    {
+      "name": "nflow",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nhatnam1507/nflow.git",
+        "path": "plugins/nflow"
+      },
+      "description": "Development workflow: brainstorm, build, commit and pr",
+      "homepage": "https://github.com/nhatnam1507/nflow"
+    }
+  ]
+}
